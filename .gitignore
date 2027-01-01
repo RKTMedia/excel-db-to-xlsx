@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+input_base/
+output_base/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+last_run.log
+.env
