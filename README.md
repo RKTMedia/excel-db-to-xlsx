@@ -1,5 +1,7 @@
 # excel-db-to-xlsx
 
+[Releases](https://github.com/RKTMedia/excel-db-to-xlsx/releases) · [History](CHANGELOG.md) · [Git](https://github.com/RKTMedia/excel-db-to-xlsx/commits/main/) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/RKTMedia/excel-db-to-xlsx/issues/new/choose)
+
 A small Python utility that finds SQLite database files in `input_base/` and exports each database's tables to an Excel workbook in `output_base/`.
 
 ## Requirements
